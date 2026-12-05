@@ -28,4 +28,11 @@ With `Config.StandProps.sign.dui = false` there is no name card. Then this resou
 
 ## Compatibility
 
-Works with `tw-foodstandjob` 1.0.1 and newer.
+| `tw-foodstandjob` | `tw-foodstandjob_cjk` |
+| --- | --- |
+| 1.0.4 and newer | [1.0.4](https://github.com/Tworst-Shop/tw-foodstandjob_cjk/releases/tag/v1.0.4) |
+| 1.0.1 to 1.0.3 | [1.0.1](https://github.com/Tworst-Shop/tw-foodstandjob_cjk/releases/tag/v1.0.1) |
+
+The two versions do not mix. When you update the job to 1.0.4, delete the old `tw-foodstandjob_cjk` folder and install 1.0.4.
+
+Works on FiveM Legacy and FiveM for GTA V Enhanced.
